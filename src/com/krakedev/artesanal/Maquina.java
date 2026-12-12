@@ -9,6 +9,11 @@ public class Maquina {
 	private double capacidadMaxima;
 	private double cantidadActual;
 	
+	
+	public Maquina() {
+		
+	}
+	
 	public Maquina (String nombreCerveza, String codigo, String descripcion, double precioPorMl, double capacidadMaxima) {
 		
 		this.nombreCerveza = nombreCerveza;
